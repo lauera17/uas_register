@@ -10,10 +10,11 @@
 <center>
 <div class="container">
   <h2>Form Registrasi</h2>
-  <form action="koneksi.php" method="post">
-    <label for="username">Username:</label><br>
-    <input type="text" id="username" name="username" required><br><br>
-    
+  
+<form action="oke.php" method="POST">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
     <label for="email">Email:</label><br>
     <input type="email" id="email" name="email" required><br><br>
     

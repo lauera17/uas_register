@@ -1,10 +1,8 @@
 <?php
-include 'regist.php';
-
 $host = "localhost";
 $user = "root";
 $pass = "";
-$db   = "db_register_sistem";
+$db   = "tb_oke1";
 
 $conn = mysqli_connect($host, $user, $pass, $db);
 if (!$conn) {
